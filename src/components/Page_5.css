@@ -1,0 +1,136 @@
+.calculator-section {
+  width: 100%;
+  padding: 80px 60px;
+  background: #f3f7fc;
+  box-sizing: border-box;
+}
+
+.calculator-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.calculator-header {
+  max-width: 1000px;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.calculator-label {
+  font-size: 48px;
+  color: #0d3f7d;
+  margin: 0;
+}
+
+.calculator-title {
+    font-size: 48px;
+    line-height: 1.05;
+    font-weight: 500;
+    color: #1f5ca7;
+    margin: 12px 0 16px;
+}
+
+.calculator-copy {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #4f6a8f;
+  max-width: 680px;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.calculator-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  border-radius: 28px;
+  background: #c7e0fd;
+  min-height: 320px;
+  align-items: center;
+}
+
+.calculator-card-copy {
+  max-width: 52%;
+}
+
+.calculator-card-copy h3 {
+  font-size: 24px;
+  margin: 0 0 14px;
+  color: #0b2f5f;
+}
+
+.calculator-card-copy p {
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #4f6a8f;
+}
+
+.calculator-button {
+  border: 1px solid #0b2f5f;
+  background: #ffffff;
+  color: #0b2f5f;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calculator-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(11, 47, 95, 0.12);
+}
+
+.calculator-card-image {
+  max-width: 42%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator-card-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 18px;
+}
+
+@media (max-width: 1024px) {
+  .calculator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .calculator-card-copy {
+    max-width: 100%;
+  }
+
+  .calculator-card-image {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .calculator-section {
+    padding: 40px 20px;
+  }
+
+  .calculator-title {
+    font-size: 36px;
+  }
+
+  .calculator-card {
+    padding: 24px;
+  }
+}
